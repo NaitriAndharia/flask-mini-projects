@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-4">
+<h3 class="text-center text-danger">🍕 Pizza Menu</h3>
+
+<form method="post">
+
+<div class="row text-center">
+<div class="col-md-3">
+<img src="/static/pizza1.jpg" class="img-fluid">
+<br>
+<input type="radio" name="pizza" value="Margherita" required> Margherita<br>
+<span class="text-success">🔥 Buy 1 Get 1</span>
+</div>
+
+<div class="col-md-3">
+<img src="/static/pizza2.jpg" class="img-fluid">
+<br>
+<input type="radio" name="pizza" value="Farmhouse"> Farmhouse<br>
+<span class="text-success">🔥 20% OFF</span>
+</div>
+
+<div class="col-md-3">
+<img src="/static/pizza3.jpg" class="img-fluid">
+<br>
+<input type="radio" name="pizza" value="Peppy Paneer"> Peppy Paneer<br>
+<span class="text-success">🔥 Free Cheese</span>
+</div>
+
+<div class="col-md-3">
+<img src="/static/pizza4.jpg" class="img-fluid">
+<br>
+<input type="radio" name="pizza" value="Veg Extravaganza"> Veg Extravaganza<br>
+<span class="text-success">🔥 Best Seller</span>
+</div>
+</div>
+
+<hr>
+
+<h5>Select Size</h5>
+<input type="radio" name="size" value="S" required> Small ₹150  
+<input type="radio" name="size" value="M"> Medium ₹250  
+<input type="radio" name="size" value="L"> Large ₹350  
+
+<br><br>
+
+<h5>Add Ons</h5>
+<input type="checkbox" name="topping"> Extra Topping  
+<input type="checkbox" name="cheese"> Extra Cheese  
+
+<br><br>
+
+<button class="btn btn-success w-100">
+Proceed to Payment
+</button>
+
+</form>
+</div>
+</body>
+</html>
